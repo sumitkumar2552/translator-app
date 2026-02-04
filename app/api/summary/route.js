@@ -5,6 +5,14 @@ import { openai } from "@/lib/openai";
 export async function POST() {
   await connectDB();
 
+  // ✅ If OpenAI key/quota not available
+  if (!openai) {
+    return Response.json({
+      summary:
+        "AI Summary unavailable because OpenAI quota/billing is not enabled.",
+    });
+  }
+
   const messages = await Message.find().sort({ createdAt: 1 });
 
   const convo = messages
