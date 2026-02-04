@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# 🏥 Healthcare Doctor–Patient Translation Web Application
 
-## Getting Started
+A full-stack prototype web application that acts as a real-time translation bridge between doctors and patients.  
+The platform supports multilingual chat, audio message recording, conversation persistence, search, and AI-assisted summarization.
 
-First, run the development server:
+This project was built as part of a take-home assignment for **Nao Medical**.
+
+---
+
+## 🚀 Live Demo
+
+🔗 Deployed Link: **(Add your Vercel deployment link here)**  
+Example: https://translator-app.vercel.app
+
+---
+
+## 📌 Project Overview
+
+Healthcare conversations often require fast and accurate communication between doctors and patients who may speak different languages.  
+This application provides a simple real-time translation workflow with support for both text and audio interactions.
+
+---
+
+## ✅ Features Implemented
+
+### Core Functionalities
+
+- **Doctor & Patient Role-Based Chat**
+  - Clear visual distinction between both roles
+
+- **Real-Time Translation Workflow**
+  - Messages are translated into the selected target language via API integration
+
+- **Conversation Logging**
+  - All messages are stored with timestamps in MongoDB
+
+- **Audio Recording & Playback**
+  - Users can record audio directly from the browser
+  - Uploaded audio clips appear inside the chat thread
+
+- **Conversation Search**
+  - Keyword search across stored conversation history
+
+- **AI-Powered Summary (Attempted)**
+  - Summary generation endpoint implemented using OpenAI API
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+- Next.js (App Router)
+- React
+- TailwindCSS
+
+### Backend
+- Next.js API Routes
+- MongoDB Atlas (Database)
+
+### AI Integration
+- OpenAI API (Translation + Summarization)
+
+### Audio Storage
+- Cloudinary Upload API
+
+---
+
+## ⚙️ Setup Instructions (Run Locally)
+
+### 1. Clone Repository
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone <your-repo-link>
+cd translator-app
